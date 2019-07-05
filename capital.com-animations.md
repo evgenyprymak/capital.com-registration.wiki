@@ -5,5 +5,5 @@
 
 [Referral](https://evgenyprymak.github.io/capital.com-registration/referral-stuff/)
 
-[Messages](https://evgenyprymak.github.io/capital.com-registration/biases/intex.html)
+[Messages](https://evgenyprymak.github.io/capital.com-registration/Biases/)
 
