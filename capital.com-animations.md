@@ -7,3 +7,5 @@
 
 [Messages](https://evgenyprymak.github.io/capital.com-registration/Biases/)
 
+[Logo animation](https://evgenyprymak.github.io/capital.com-logo-animation-test-1/)
+
